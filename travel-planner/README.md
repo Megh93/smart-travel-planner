@@ -1,16 +1,56 @@
-# React + Vite
+# Smart Travel Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive React web app that shows live weather, a 5-day forecast and top tourist attractions for any city, with a save-trip feature using localStorage.
 
-Currently, two official plugins are available:
+**Live Demo:** https://smart-travel-planner-tau-ten.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Search any city worldwide
+- Live weather: temperature, condition, humidity, wind speed
+- 5-day weather forecast with icons
+- Top tourist attractions, with well-known places listed first
+- Save and remove favourite places (persisted with localStorage)
+- Loading and error handling for invalid cities and network issues
+- Responsive design with a full-screen background and glassmorphism cards
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React (Hooks: useState, useEffect)
+- Vite
+- OpenWeatherMap API (current weather and forecast)
+- Geoapify Places API (tourist attractions)
+- CSS3 (Flexbox, Grid, media queries)
+- Deployed on Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+
+1. Clone the repository
+
+   git clone https://github.com/Megh93/smart-travel-planner.git
+   cd smart-travel-planner
+
+2. Install dependencies
+
+   npm install
+
+3. Create a `.env` file in the project root
+
+   VITE_WEATHER_KEY=your_openweathermap_key
+   VITE_GEO_KEY=your_geoapify_key
+
+4. Start the dev server
+
+   npm run dev
+
+## What I Learned
+
+- Fetching and combining data from multiple REST APIs
+- Managing state and side effects with React Hooks
+- Persisting data in the browser with localStorage
+- Keeping API keys out of source control with environment variables
+- Deploying a Vite app to Vercel
+
+## Author
+
+Megh93
